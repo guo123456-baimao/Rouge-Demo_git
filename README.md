@@ -2,7 +2,7 @@
 
 •	CustomDate/   自定义数据/包装器目录（项目内部小类型），	核心职责：放置用于项目内部管理的轻量自定义类型/包装器（非游戏数据 SO），用于 Addressables 资源管理的引用计数封装。
 
-•	Enemys/   敌人模块核心目录，涵盖敌人属性配置（SO）、有限状态机（FSM）实现、寻路/检测/攻击/死亡等行为脚本与视图。关键脚本：Enemy_Model.cs、Enemy_State.cs、Enemy_StateMachine.cs、Enemy_Controller.cs、Enemy_View.cs（Animator）。该模块使用 NavMesh进行寻路与范围检测。
+•	Enemys/   敌人模块核心目录，涵盖敌人属性配置（SO）、有限状态机（FSM）实现、寻路/检测/攻击/死亡等行为脚本与视图。关键脚本：Enemy_Model.cs、Enemy_State.cs、Enemy_StateMachine.cs、Enemy_Controller.cs、Enemy_View.cs。该模块使用 NavMesh进行寻路与范围检测。
 
 •	Factorys/   工厂模块核心目录，涵盖基类工厂与具体工厂实现，负责敌人/对象的按区域生成与对象池预热。关键脚本示例：EnemyFactory（抽象生成逻辑）、SkeletonFactory.cs（骨骼敌人工厂），职责：预热 prefab 到池、在指定 spawn 区域生成、处理碰撞/重试逻辑。
 
